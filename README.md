@@ -1,87 +1,143 @@
 # Meu Kit de IA
 
-Desafio de Projeto da [DIO](https://dio.me): monte o seu kit de IA para o dia a dia e delegue uma tarefa real, com você no comando.
-
-O kit foi criado pelo Expert Bruno Lima com os prompts, templates, checklists e skills usados nas Aulas. Ele não é uma apostila: abra a pasta que resolve o seu problema, copie o modelo, adapte e use.
+Repositório criado para o Desafio de Projeto da DIO (**Meu Kit de IA**), reunindo atalhos reutilizáveis, checklist de conferência, skill de revisão financeira e o registro completo de uma tarefa real delegada à IA com supervisão humana.
 
 **Copie → adapte → teste → confira → melhore**
 
-## Como Fazer o Desafio
-
-Você não precisa instalar nada nem saber programar. Tudo acontece no navegador.
-
-1. Clique em **Use this template**, depois em **Create a new repository**. Dê um nome simples, como `meu-kit-de-ia`, deixe **Public** e confirme.
-2. Siga os passos abaixo com uma tarefa real da sua semana.
-3. Preencha a seção [Minha Entrega](#minha-entrega) da sua cópia e entregue o link dela na DIO.
-
-## Os Passos
-
-1. **Escolha uma tarefa real.** Comece pelo trabalho que se repete na sua semana, como preparar uma reunião ou montar um relatório, e não pela ferramenta.
-2. **Pegue um modelo.** Abra a pasta do kit que combina com a sua tarefa. Cada modelo tem um botão de copiar no canto.
-3. **Adapte.** Troque o que está entre colchetes pelo seu contexto, objetivo, dados, limites e formato.
-4. **Teste.** A primeira resposta é um ponto de partida. Ajuste até funcionar para a sua realidade.
-5. **Delegue.** Com o [template de delegação](02-templates/03-delegacao.md), entregue a tarefa à IA. Peça o plano antes de ela começar, acompanhe e valide o resultado.
-6. **Confira.** Provável não é o mesmo que verdadeiro. Revise com o [Pare, Confira, Use](03-checklists/01-pare-confira-use.md) antes de usar.
-
 ## O Que Tem no Kit
 
-| Pasta | Para que serve |
-|---|---|
-| [01-prompts](01-prompts) | Pedidos prontos para adaptar: escrita, comunicação, pesquisa, comparação e preparação de reuniões |
-| [02-templates](02-templates) | Estruturas para preencher: bom pedido, pesquisa e decisão, e delegação |
-| [03-checklists](03-checklists) | Revisão de respostas, de textos e de tarefas delegadas |
-| [04-skills](04-skills) | Como criar uma skill, e a Skill Preparador de Reuniões usada nas Aulas |
-| [05-delegacao-e-automacao](05-delegacao-e-automacao) | Gatilhos de automação, supervisão e checkpoints |
+| Pasta | Conteúdo |
+| :--- | :--- |
+| `01-prompts` | Pedidos prontos para adaptar ao dia a dia |
+| `02-templates` | Estruturas de bom pedido, pesquisa/decisão e delegação |
+| `03-checklists` | Checklist **Pare, Confira, Use** adaptado para revisão financeira |
+| `04-skills` | Skill reutilizável de **Revisão Financeira Semanal** |
+| `05-delegacao-e-automacao` | Gatilhos de agendamento semanal, alertas por condição e checkpoints |
 
-## Os Frameworks das Aulas
+## Frameworks Aplicados
 
-- **Bom pedido:** contexto + instrução + objetivo + formato. Quanto menos a IA precisa adivinhar, melhor você consegue avaliar a resposta.
-- **Pesquisa e decisão:** pergunta → pesquisa → critérios → comparação → você. Peça fontes quando precisar de informação externa. A decisão final é sua.
-- **Segurança:** pare → confira → use. Valide fatos, números, datas, fontes e contexto.
-- **Atalhos reutilizáveis:** criar → testar → ajustar → salvar. Separe as instruções fixas das informações que mudam a cada uso.
-- **Delegação:** objetivo + contexto + recursos + limites + sucesso. Autonomia funciona melhor quando o resultado esperado está claro.
-- **Supervisão:** definir → delegar → acompanhar → validar. Em tarefas maiores, confira o plano, acompanhe os checkpoints e valide o resultado.
-
-> A IA pode ajudar você a escrever, pesquisar, organizar e executar. A responsabilidade pelo resultado continua sendo sua.
-
----
+- **Bom pedido:** contexto + instrução + objetivo + formato.
+- **Segurança:** pare → confira → use (validação de contas, datas e privacidade).
+- **Atalhos reutilizáveis:** instruções fixas separadas dos dados que mudam a cada semana.
+- **Delegação:** objetivo + contexto + recursos + limites + critério de sucesso.
+- **Supervisão:** definir → delegar → acompanhar → validar (nada é alterado ou enviado sem aprovação).
 
 ## Minha Entrega
 
-Na sua cópia, abra este README, clique no lápis (**Edit this file**) e role até aqui. Troque cada frase em itálico pelo que você fez e cole o texto dentro dos blocos já prontos. Para pôr um print, é só colar a imagem com Ctrl+V. No fim, clique em **Commit changes**.
-
-Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal nos textos e nos prints.
-
 ### Minha Tarefa Real
 
-_Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
+Escolhi a **revisão semanal do meu controle financeiro híbrido** (fluxo diário + vencimento de faturas de cartão). É uma rotina que se repete toda semana, consome tempo quando conferida manualmente e traz risco de esquecer uma fatura ou não perceber o desvio acumulado nos gastos diários. Com IA supervisionada, consigo comparar previsto vs. real rapidamente e decidir ajustes antes que o saldo fique negativo.
+
+Para este repositório público, todos os valores, datas, nomes de cartões e contas são **100% fictícios/anonimizados**. Os testes foram executados exclusivamente em uma cópia de segurança da planilha, mantendo a original intacta.
 
 ### Meus Atalhos
 
-_Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
+Adaptei dois modelos do kit (**Bom pedido** e **Checklist de revisão**) para a minha rotina financeira semanal.
+
+- **O que fica fixo:** estrutura de comparação, separação entre fatos encontrados e sugestões da IA, regras de privacidade e proibição de alterar a planilha original sem aprovação.
+- **O que muda a cada uso:** período analisado, saldo inicial, valores de entradas/saídas, gasto variável real e vencimentos das faturas.
+
+#### Atalho 1 — Resumo Semanal Previsto vs. Real
 
 ```text
-Cole aqui o seu primeiro atalho, já adaptado.
+Você é meu assistente de revisão financeira semanal.
+Use APENAS os dados anonimizados abaixo (não invente números).
+
+Compare Previsto vs. Real no período [DATA_INICIO] a [DATA_FIM]:
+- Saldo inicial: [VALOR]
+- Entradas previstas/reais: [VALOR]
+- Saídas fixas: [VALOR]
+- Gasto diário previsto vs. real: [PREVISTO] vs. [REAL]
+- Faturas com vencimento no período: [CARTAO_E_VALOR]
+
+Formato de saída:
+1. Tabela compacta (Previsto | Real | Diferença).
+2. Seção "Fatos encontrados" (apenas o que está nos números).
+3. Seção "Sugestões da IA" (ações possíveis para evitar saldo negativo).
+Limite: não execute nenhuma ação externa e não altere a planilha original.
 ```
 
+#### Atalho 2 — Checklist de Conferência (Pare, Confira, Use)
+
 ```text
-Cole aqui o seu segundo atalho, já adaptado.
+Revise a análise financeira abaixo antes de eu usar:
+[COLE_A_ANALISE_DA_IA]
+
+Verifique e responda item a item:
+1. A soma (Saldo Inicial + Entradas - Saídas Fixas - Gasto Diário - Faturas) bate com o Saldo Final?
+2. Alguma fatura ou despesa fixa foi contada duas vezes?
+3. Há algum dado sensível (e-mail, nome real, conta, empresa) que precisa ser removido antes de compartilhar?
+4. O que é fato confirmado pelos números e o que é apenas estimativa/sugestão?
 ```
 
 ### Minha Delegação
 
 ```text
-Cole aqui o pedido que você entregou à IA, com objetivo, contexto, recursos, limites e sucesso.
+Objetivo:
+Realizar a revisão semanal do fluxo de caixa em uma cópia de teste da planilha de controle financeiro híbrido, identificando desvios de gasto variável e risco de saldo negativo antes do vencimento das faturas.
+
+Contexto:
+Toda semana preciso acompanhar o fluxo diário (entradas, saídas fixas, gasto diário previsto vs. real e vencimento de cartões). Para proteger os dados reais, este registro usa apenas a cópia de teste e valores fictícios.
+
+Recursos:
+- Cópia de teste da planilha (abas 01_Config_e_Metas e 02_Fluxo_Diario).
+- Atalhos adaptados acima (Resumo Semanal e Checklist Pare, Confira, Use).
+- Skill de apoio em 04-skills/skill-revisao-financeira-semanal.md.
+
+Limites (exigem minha aprovação antes de acontecer):
+- Não modificar a planilha original.
+- Não realizar pagamentos, transferências nem enviar mensagens ou e-mails externos.
+- Não reclassificar categorias nem apagar linhas sem confirmação prévia.
+
+Critério de sucesso:
+1. Plano apresentado e aprovado antes da execução.
+2. Cálculos de saldo acumulado conferidos sem duplicidade.
+3. Fatos encontrados separados claramente das sugestões da IA.
+4. Nenhum dado pessoal, financeiro real ou corporativo exposto.
 ```
 
 ### O Plano da IA
 
-_Cole o print do plano e conte o que você ajustou antes de a IA começar._
+*(Cole aqui com Ctrl+V o print do plano apresentado pela IA antes da execução.)*
+
+Resumo do plano aprovado:
+1. Ler os parâmetros em `01_Config_e_Metas` (saldo inicial, meta de gasto diário, folga mínima e vencimentos dos cartões).
+2. Cruzar os lançamentos fictícios da semana em `02_Fluxo_Diario`.
+3. Recalcular saldo diário e saldo acumulado.
+4. Listar alertas de saldo negativo e desvios acima de R$ 20,00 no gasto variável.
+5. Entregar o relatório separando **fatos encontrados** e **sugestões da IA**.
+
+Ajustes feitos antes de liberar a execução: reforcei que a IA trabalhasse apenas na cópia de teste, não reclassificasse categorias sozinha e não enviasse nenhum alerta externo sem aprovação.
 
 ### O Resultado
 
-_Cole o print do resultado e conte como você conferiu antes de usar._
+*(Cole aqui com Ctrl+V o print da tabela e da análise final conferida.)*
+
+| Indicador (semana fictícia 04/01 a 10/01) | Previsto | Real / Projetado | Diferença |
+| :--- | :---: | :---: | :---: |
+| Saldo inicial (04/01) | R$ 850,00 | R$ 850,00 | R$ 0,00 |
+| Entradas da semana (Renda extra exemplo) | +R$ 600,00 | +R$ 600,00 | R$ 0,00 |
+| Saídas fixas (Conta fixa exemplo — 06/01) | -R$ 280,00 | -R$ 280,00 | R$ 0,00 |
+| Gasto diário variável (7 dias × R$ 20,00) | -R$ 140,00 | -R$ 195,00 | -R$ 55,00 |
+| Fatura `Cartão A` (vencimento 10/01) | -R$ 1.150,00 | -R$ 1.150,00 | R$ 0,00 |
+| **Saldo final projetado (10/01)** | **-R$ 120,00** | **-R$ 175,00** | **-R$ 55,00** |
+
+**Fatos encontrados:**
+- O gasto variável da semana ficou **R$ 55,00 acima** do previsto (R$ 195,00 vs. R$ 140,00).
+- No vencimento do `Cartão A` (10/01), o saldo acumulado fica negativo em **-R$ 175,00**.
+
+**Sugestões da IA (decisão final é sua):**
+- Cobrir pelo menos **R$ 175,00** antes de 10/01 para não fechar no vermelho (ou **R$ 375,00** para manter uma folga mínima fictícia de R$ 200,00).
+- Reduzir gastos variáveis na semana seguinte em cerca de R$ 55,00 para compensar o desvio.
+
+Como conferi antes de usar (**Pare → Confira → Use**): validei manualmente a soma (`850 + 600 - 280 - 195 - 1.150 = -175`), confirmei que a diferença de `-R$ 55,00` corresponde exatamente ao excesso nos variáveis (`195 - 140`) e revisei o texto para garantir ausência total de dados reais, e-mails ou nomes de empresas.
+
+### Evolução do Kit
+
+- **Skill criada:** `04-skills/skill-revisao-financeira-semanal.md` (padroniza a execução semanal).
+- **Checklist pronto:** `03-checklists/checklist-pare-confira-use.md` (validação rápida de números e privacidade).
+- **Automação e checkpoints:** `05-delegacao-e-automacao/automacao-e-checkpoints.md` (agenda semanal + gatilho por condição).
 
 ### Como Foi para Você
 
-_Conte em poucas linhas o que mudou no seu dia a dia._
+Separar o processo em **plano → execução → conferência** deixou minha revisão financeira semanal muito mais rápida, clara e segura. Em vez de improvisar um pedido diferente toda semana, agora tenho um fluxo repetível em que a IA organiza os números e aponta desvios, mas a decisão final e qualquer ação real continuam comigo.
